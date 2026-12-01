@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cyberdecoded.github.io/sitemap.xml
